@@ -48,4 +48,15 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 
 ***
 
-## Signing Commits
+### Signing Commits
+Configure your Git client to sign commits
+- Open terminal and Configure signing commits by default:
+    - for all repos: `git config --global commit.gpgsign true`
+    - for a single repo: `git config commit.gpgsign true`
+- Just a single commit: `git commit -S -m your commit message` while making a commit
+
+### VS Code settings (optional)
+Setup your VS Code for signing commits
+- Open VS code settings (UI)
+- Search for **Enable commit signing** (git.enableCommitSigning)
+- Enable it.
