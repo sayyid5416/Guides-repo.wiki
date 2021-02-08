@@ -26,24 +26,22 @@
 2. Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 3. Get the ASCII armor format key `gpg --armor --export key_copied_in_above_step`
-4. Copy your GPG key
+4. Copy your GPG key _(will be pasted in next step)_
     > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
 
 ### Adding GPG key to GitHub account
-1. On Github.com, Go to your account settings
-2. Choose [SSH and GPG keys](https://github.com/settings/keys)
-3. Click **New GPG key**
-4. In the "Key" field, paste the GPG key you copied [in this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key)
-    > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
-5. Click **Add GPG key**.
-6. To confirm the action, enter your GitHub password.
+1. Go to [SSH and GPG keys settings](https://github.com/settings/keys) in your GitHub account.
+2. Click **New GPG key**
+3. In the _"Key"_ field, paste the **ASCII format GPG key**, _(copied in [previous step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key))_
+4. Click **Add GPG key** and enter your GitHub password to confirm.
 
 ### Telling Git about your signing key
 To sign commits locally, you need to inform Git that there's a GPG key you'd like to use.
 1. Open Git Bash.
 2. Get GPG keys: `gpg --list-secret-keys --keyid-format LONG`
-3. From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
+3. From the list of GPG keys, copy the **GPG key** ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
+4. Set your GPG signing key in Git: `git config --global user.signingkey your_copied_gpg_key`
 
 ***
 
