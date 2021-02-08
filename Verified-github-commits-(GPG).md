@@ -11,7 +11,7 @@
     - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#generate-a-new-key-account-must-be-verified).
     - If there's an existing GPG key:  [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
 
-### Generate a new key (account must be [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address))
+### Generate a new key
 - Open Git Bash.
 - `gpg --full-generate-key`
 - press Enter to accept the default RSA and RSA.
@@ -24,23 +24,19 @@
 ### Get the ASCII armor format key
 - Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
 - From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
-
-`$ gpg --list-secret-keys --keyid-format LONG`
-`/Users/hubot/.gnupg/secring.gpg`
-`------------------------------------`
-`sec   4096R/3AA5C34371567BD2 2016-03-10 [expires: 2017-03-10]`
-`uid                          Hubot `
-`ssb   4096R/42B317FD4BA89E7A 2016-03-10`
+    > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 
 - Get the ASCII armor format key `gpg --armor --export key_copied_in_above_step`
-- Copy your GPG key _(beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----)_
+- Copy your GPG key
+    > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
 - Add the GPG key to your GitHub account.
 
 ### Adding GPG key to GitHub account
 - On Github.com, Go to your account settings
 - Choose [SSH and GPG keys](https://github.com/settings/keys)
 - Click **New GPG key**
-- In the "Key" field, paste the GPG key you copied _(beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----)_
+- In the "Key" field, paste the GPG key you copied [in this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key)
+    > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
 - Click **Add GPG key**.
 - To confirm the action, enter your GitHub password.
 
@@ -49,13 +45,7 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 - Open Git Bash.
 - Get GPG keys: `gpg --list-secret-keys --keyid-format LONG`
 - From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
-`gpg --list-secret-keys --keyid-format LONG`
-`/Users/hubot/.gnupg/secring.gpg`
-`------------------------------------`
-`sec   4096R/3AA5C34371567BD2 2016-03-10 [expires: 2017-03-10]`
-`uid                          Hubot `
-`ssb   4096R/42B317FD4BA89E7A 2016-03-10`
-- Set your GPG key in Git: `git config --global user.signingkey your_copied_key`
+    > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 
 ## Signing Commits
 
