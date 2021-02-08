@@ -9,7 +9,7 @@
 1. Open Git Bash _(installed with Git)_
 2. Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
     - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#generate-a-new-key).
-    - If there's an existing GPG key:  [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
+    - If there's an existing GPG key:  [Go directly to this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#get-the-ascii-armor-format-key).
 
 ### Generate a new key
 1. Open Git Bash.
@@ -22,13 +22,12 @@
 8. Type a secure **passphrase** _(leave empty if you don't want to set a passphrase)_.
 
 ### Get the ASCII armor format key
-1. Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
-2. Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`:
+1. Get a list of all your keys `gpg --list-secret-keys --keyid-format LONG`
+2. Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 3. Get the ASCII armor format key `gpg --armor --export key_copied_in_above_step`
 4. Copy your GPG key
     > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
-5. [Add the GPG key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#adding-gpg-key-to-github-account).
 
 ### Adding GPG key to GitHub account
 1. On Github.com, Go to your account settings
