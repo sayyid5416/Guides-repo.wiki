@@ -9,8 +9,8 @@
 - Open Git Bash _(installed with Git)_
 - `gpg --list-secret-keys --keyid-format LONG`
 - Check the output to see if you have a GPG key pair.
-    - If there are no GPG key pairs, then generate a new key.
-    - If there's an existing GPG key pair, then add your key to your GitHub account.
+    - If there are no GPG key pairs, then [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#generate-a-new-key-account-must-be-verified).
+    - If there's an existing GPG key pair, then [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
 
 ### Generate a new key (account must be [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address))
 - Open Git Bash.
