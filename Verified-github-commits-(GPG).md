@@ -6,44 +6,44 @@
 
 ## Process
 ### Checking for existing GPG keys
-- Open Git Bash _(installed with Git)_
-- Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
+1. Open Git Bash _(installed with Git)_
+2. Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
     - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#generate-a-new-key-account-must-be-verified).
     - If there's an existing GPG key:  [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
 
 ### Generate a new key
-- Open Git Bash.
-- Generate key: `gpg --full-generate-key`
-- press Enter to accept the default **RSA and RSA**.
-- Enter **4096 bits**, when asked for key size.
-- Choose the key validity. Press Enter for the **default validity (key won't expire)**
-- Verify that your selections are correct.
-- Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
-- Type a secure **passphrase**.
+1. Open Git Bash.
+2. Generate key: `gpg --full-generate-key`
+3. press Enter to accept the default **RSA and RSA**.
+4. Enter **4096 bits**, when asked for key size.
+5. Choose the key validity. Press Enter for the **default validity (key won't expire)**
+6. Verify that your selections are correct.
+7. Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
+8. Type a secure **passphrase**.
 
 ### Get the ASCII armor format key
-- Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
-- Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`:
+1. Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
+2. Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`:
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
-- Get the ASCII armor format key `gpg --armor --export key_copied_in_above_step`
-- Copy your GPG key
+3. Get the ASCII armor format key `gpg --armor --export key_copied_in_above_step`
+4. Copy your GPG key
     > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
-- [Add the GPG key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#adding-gpg-key-to-github-account).
+5. [Add the GPG key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#adding-gpg-key-to-github-account).
 
 ### Adding GPG key to GitHub account
-- On Github.com, Go to your account settings
-- Choose [SSH and GPG keys](https://github.com/settings/keys)
-- Click **New GPG key**
-- In the "Key" field, paste the GPG key you copied [in this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key)
+1. On Github.com, Go to your account settings
+2. Choose [SSH and GPG keys](https://github.com/settings/keys)
+3. Click **New GPG key**
+4. In the "Key" field, paste the GPG key you copied [in this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key)
     > beginning with -----BEGIN PGP PUBLIC KEY BLOCK----- and ending with -----END PGP PUBLIC KEY BLOCK-----
-- Click **Add GPG key**.
-- To confirm the action, enter your GitHub password.
+5. Click **Add GPG key**.
+6. To confirm the action, enter your GitHub password.
 
 ### Telling Git about your signing key
 To sign commits locally, you need to inform Git that there's a GPG key you'd like to use.
-- Open Git Bash.
-- Get GPG keys: `gpg --list-secret-keys --keyid-format LONG`
-- From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
+1. Open Git Bash.
+2. Get GPG keys: `gpg --list-secret-keys --keyid-format LONG`
+3. From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 
 ***
@@ -57,6 +57,6 @@ Configure your Git client to sign commits
 
 ### VS Code settings (optional)
 Setup your VS Code for signing commits
-- Open VS code settings (UI)
-- Search for **Enable commit signing** (git.enableCommitSigning)
-- Enable it.
+1. Open VS code settings (UI)
+2. Search for **Enable commit signing** (git.enableCommitSigning)
+3. Enable it.
