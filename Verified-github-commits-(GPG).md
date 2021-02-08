@@ -8,7 +8,7 @@
 ### Checking for existing GPG keys
 1. Open Git Bash _(installed with Git)_
 2. Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
-    - If there's no GPG key:  [generate a new key]https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#generate-a-new-key).
+    - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#generate-a-new-key).
     - If there's an existing GPG key:  [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
 
 ### Generate a new key
