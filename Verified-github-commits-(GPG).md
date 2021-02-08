@@ -19,7 +19,7 @@
 5. Choose the key validity. Press Enter for the **default validity (key won't expire)**
 6. Verify that your selections are correct.
 7. Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
-8. Type a secure **passphrase**.
+8. Type a secure **passphrase** _(leave empty if you don't want to set a passphrase)_.
 
 ### Get the ASCII armor format key
 1. Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
@@ -60,3 +60,14 @@ Setup your VS Code for signing commits
 1. Open VS code settings (UI)
 2. Search for **Enable commit signing** (git.enableCommitSigning)
 3. Enable it.
+
+### Change/Remove passphrase (optional)
+1. Open Git Bash
+2. Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
+3. Copy the GPG **key ID** you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`:
+    > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
+4. Edit key using: `gpg --edit-key your_copied_key_id`
+5. Type `passwd` at `gpg>` prompt to change the passphrase.
+    > - You need to supply old passphrase to unlock the secret key
+    > - Finally, enter the new passphrase. **Note:** _Leave Blank if you want to remove passphrase_.
+6. Type `save` at `gpg>` prompt to save all the changes.
