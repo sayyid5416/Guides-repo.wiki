@@ -1,10 +1,10 @@
 
-# Requirement
-- Install **Gpg4win **from https://www.gnupg.org/download/  [GnuPG binary releases]
-- Install **Git **from https://git-scm.com/downloads
+## Requirement
+- Install **Gpg4win** from https://www.gnupg.org/download/  [GnuPG binary releases]
+- Install **Git** from https://git-scm.com/downloads
 
 
-# Process
+## Process
 ### Checking for existing GPG keys
 - Open Git Bash _(installed with Git)_
 - `gpg --list-secret-keys --keyid-format LONG`
@@ -56,7 +56,7 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 `ssb   4096R/42B317FD4BA89E7A 2016-03-10`
 - Set your GPG key in Git: `git config --global user.signingkey your_copied_key`
 
-# Signing Commits
+## Signing Commits
 
 
 
