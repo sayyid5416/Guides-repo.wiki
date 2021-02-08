@@ -1,8 +1,8 @@
-
-## Requirement
+## Requirements
 - Install [Gpg4win](https://www.gnupg.org/download) _(GnuPG binary releases)_
 - Install [Git](https://git-scm.com/downloads)
 
+***
 
 ## Process
 ### Checking for existing GPG keys
@@ -46,17 +46,6 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 - From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
     > sec   4096R/`3AA5C34371567BD2` 2016-03-10 [expires: 2017-03-10]
 
+***
+
 ## Signing Commits
-
-
-
-
-
-
-
-
-
-
-
-
-
