@@ -1,16 +1,15 @@
 
 ## Requirement
-- Install **Gpg4win** from https://www.gnupg.org/download/  [GnuPG binary releases]
-- Install **Git** from https://git-scm.com/downloads
+- Install [Gpg4win](https://www.gnupg.org/download) _(GnuPG binary releases)_
+- Install [Git](https://git-scm.com/downloads)
 
 
 ## Process
 ### Checking for existing GPG keys
 - Open Git Bash _(installed with Git)_
-- `gpg --list-secret-keys --keyid-format LONG`
-- Check the output to see if you have a GPG key pair.
-    - If there are no GPG key pairs, then [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#generate-a-new-key-account-must-be-verified).
-    - If there's an existing GPG key pair, then [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
+- Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
+    - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#generate-a-new-key-account-must-be-verified).
+    - If there's an existing GPG key:  [add your key to your GitHub account](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#adding-gpg-key-to-github-account).
 
 ### Generate a new key (account must be [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address))
 - Open Git Bash.
@@ -21,6 +20,8 @@
 - Verify that your selections are correct.
 - Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
 - Type a secure passphrase.
+
+### Get the ASCII armor format key
 - Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
 - From the list of GPG keys, copy the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
 
