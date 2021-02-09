@@ -7,7 +7,7 @@
 ## Process
 
 <details>
-    <summary>Get your GPG key</summary>
+    <summary><b>Get your GPG key</b></summary>
 
 1. Open Git Bash _(installed with Git)_
 2. Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
@@ -23,7 +23,7 @@
 
 
 <details>
-    <summary>Get the ASCII armor format key</summary>
+    <summary><b>Get the ASCII armor format key</b></summary>
 
 1. Get a list of all your keys `gpg --list-secret-keys --keyid-format LONG`
 2. Copy the GPG key ID you'd like to use. In below example, GPG key ID is `3AA5C34371567BD2`
@@ -35,7 +35,7 @@
 
 
 <details>
-    <summary>Adding GPG key to GitHub account</summary>
+    <summary><b>Adding GPG key to GitHub account</b></summary>
 
 1. Go to [SSH and GPG keys settings](https://github.com/settings/keys) in your GitHub account.
 2. Click **New GPG key**
@@ -45,7 +45,7 @@
 
 
 <details>
-    <summary>Telling Git about your signing key</summary>
+    <summary><b>Telling Git about your signing key</b></summary>
 
 To sign commits locally, you need to inform Git that there's a GPG key you'd like to use.
 1. Open Git Bash.
@@ -60,7 +60,7 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 
 ## Additional process
 <details>
-    <summary>Signing Commits</summary>
+    <summary><b>Signing Commits</b></summary>
 
 Configure your Git client to sign commits
 - Open terminal and Configure signing commits by default:
@@ -71,7 +71,7 @@ Configure your Git client to sign commits
 
 
 <details>
-    <summary>VS Code settings (optional)</summary>
+    <summary><b>VS Code settings <em>(optional)</em></b></summary>
 
 Setup your VS Code for signing commits
 1. Open VS code settings (UI)
@@ -81,7 +81,7 @@ Setup your VS Code for signing commits
 
 
 <details>
-    <summary>Change/Remove passphrase (optional)</summary>
+    <summary><b>Change/Remove passphrase <em>(optional)</em></b></summary>
 
 1. Open Git Bash
 2. Get a list of all your keys: `gpg --list-secret-keys --keyid-format LONG`
