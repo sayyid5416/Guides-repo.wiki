@@ -5,27 +5,20 @@
 ***
 
 ## Process
+
 <details>
-<summary>Checking for existing GPG keys</summary>
+    <summary>Get your GPG key</summary>
 
 1. Open Git Bash _(installed with Git)_
 2. Get current GPG keys `gpg --list-secret-keys --keyid-format LONG`
-    - If there's no GPG key:  [generate a new key](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#generate-a-new-key).
-    - If there's an existing GPG key:  [Go directly to this step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-%28GPG%29/_edit#get-the-ascii-armor-format-key).
-</details>
-
-
-<details>
-    <summary>Generate a new key</summary>
-
-1. Open Git Bash.
-2. Generate key: `gpg --full-generate-key`
-3. press Enter to accept the default **RSA and RSA**.
-4. Enter **4096 bits**, when asked for key size.
-5. Choose the key validity. Press Enter for the **default validity (key won't expire)**
-6. Verify that your selections are correct.
-7. Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
-8. Type a secure **passphrase** _(leave empty if you don't want to set a passphrase)_.
+3. If there is a key, go to next step, or Generate a new key:
+    1. Generate key: `gpg --full-generate-key`
+    2. press Enter to accept the default **RSA and RSA**.
+    3. Enter **4096 bits**, when asked for key size.
+    4. Choose the key validity. Press Enter for the **default validity (key won't expire)**
+    5. Verify that your selections are correct.
+    6. Enter your [verified](https://docs.github.com/en/github/getting-started-with-github/verifying-your-email-address#verifying-your-email-address) user ID.
+    7. Type a secure **passphrase** _(leave empty if you don't want to set a passphrase)_.
 </details>
 
 
@@ -46,7 +39,7 @@
 
 1. Go to [SSH and GPG keys settings](https://github.com/settings/keys) in your GitHub account.
 2. Click **New GPG key**
-3. In the _"Key"_ field, paste the **ASCII format GPG key**, _(copied in [previous step](https://github.com/hussain5416/Guides-repo/wiki/Verified-github-commits-(GPG)#get-the-ascii-armor-format-key))_
+3. In the _"Key"_ field, paste the **ASCII format GPG key** _(copied in previous step)_
 4. Click **Add GPG key** and enter your GitHub password to confirm.
 </details>
 
