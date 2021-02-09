@@ -1,10 +1,10 @@
-## Requirements
+### Requirements
 - Install [Gpg4win](https://www.gnupg.org/download) _(GnuPG binary releases)_
 - Install [Git](https://git-scm.com/downloads)
 
 ***
 
-## Process
+### Process
 
 <details>
     <summary><b>Get your GPG key</b></summary>
@@ -58,7 +58,7 @@ To sign commits locally, you need to inform Git that there's a GPG key you'd lik
 
 ***
 
-## Additional process
+### Additional process
 <details>
     <summary><b>Signing Commits</b></summary>
 
