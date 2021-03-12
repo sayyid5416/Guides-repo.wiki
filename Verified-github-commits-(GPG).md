@@ -1,5 +1,5 @@
 ### Requirements
-- Install [Gpg4win](https://www.gnupg.org/download) _(GnuPG binary releases)_
+- Install [Gpg4win](https://gpg4win.org/download.html) _(or from [GnuPG binary releases](https://www.gnupg.org/download))_
 - Install [Git](https://git-scm.com/downloads)
 
 ***
