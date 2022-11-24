@@ -1,1 +1,1 @@
-- [Check all the guides here](https://github.com/hussain5416/guides-repo)
+[Check all the guides here](../../)
