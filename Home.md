@@ -1,1 +1,1 @@
-[Check all the guides here](../../)
+[Check all the guides here](../)
